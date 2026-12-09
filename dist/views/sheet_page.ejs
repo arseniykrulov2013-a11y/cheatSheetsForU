@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('partials/head') %>
+</head>
+<body>
+    <%- include('partials/header') %>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="main-cards-block container">
+        <section class="card black-custom-card mx-auto single-sheet-container" >
+            <div class="card-body">
+                <h1 class="card-title"><%= sheet[0].name %></h1>
+                <h4 class="card-title"><%= sheet[0].object %></h4>
+                <h6 class="card-text"><%= sheet[0].txt %></h6>
+                <br>
+                <br>
+                <a href="/download/file/<%= sheet[0].id %>" class="down-btn btn btn-primary custom-main-colors-gradient"><b>Скачать файл шпаргалки</b></a>
+            </div>
+        </section>
+    </div>
+    <%- include('partials/footer') %>
+</body>
+</html>

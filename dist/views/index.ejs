@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('partials/head') %>
+</head>
+<body>
+    <%- include('partials/header') %>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="main-black-block">
+        <h1 class="text-center">Cheet Sheets For U</h1>
+        <h4 class="mx-auto index-text">Ищете быстрые ответы? Наша коллекция шпаргалок поможет разобраться в сложных темах за минуты. Простые формулировки, чёткие примеры и только самое важное: экономьте время и учитесь эффективно. Всё нужное здесь!</h4>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="main-white-block">
+        <br>
+        <br>
+        <h1 class="text-center ">Самые популярные</h1>
+        <h1 class="text-center ">шпаргалки</h1>
+        <br>
+        <div class="main-cards-block container">
+            <% popular.forEach(sheet => { %>
+            <section class="card mx-auto" >
+                <div class="card-header">
+                    <h4><b><%= sheet.object %></b></h4>
+                </div>
+                <div class="card-body">
+                    <h1 class="card-title"><%= sheet.name %></h1>
+                    <h6 class="card-text"><%= sheet.txt %></h6>
+                    <br>
+                    <br>
+                    <a href="/sheets/inspect/<%= sheet.id %>" class="down-btn btn btn-primary custom-main-colors-gradient"><b>Посмотреть</b></a>
+                </div>
+            </section>
+            <% }); %>
+        </div>
+    </div>
+    <%- include('partials/footer') %>
+</body>
+</html>

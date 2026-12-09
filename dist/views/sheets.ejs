@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('partials/head') %>
+</head>
+<body>
+    <%- include('partials/header') %>
+    <br>
+    <br>
+    <br>
+    <h1 class="text-center">Каталог шпаргалок</h1>
+    <br>
+    <div class="search-form mx-auto">
+        <h2>Поиск:</h2>
+        <form name="searchSheetsForm" id="searchSheetsForm" method="post" action="/searchForSheet">
+            <input type="text" class="add-sheet-input add-sheet-input-width" required name='sheetSearch' id='sheetSearch'>
+            <br>
+            <input type="submit" class="add-sheet-input add-sheet-button-width" name='sheetSearchButton' id="sheetSearchButton" value="Найти">
+        </form>
+    </div>
+    <br>
+        <div class="main-cards-block container">
+            <% sheets.forEach(sheet => { %>
+            <section class="card black-custom-card mx-auto" >
+                <div class="card-header">
+                    <h4><b><%= sheet.object %></b></h4>
+                </div>
+                <div class="card-body">
+                    <h1 class="card-title"><%= sheet.name %></h1>
+                    <h6 class="card-text"><%= sheet.txt %></h6>
+                    <br>
+                    <br>
+                    <a href="/sheets/inspect/<%= sheet.id %>" class="down-btn btn btn-primary custom-main-colors-gradient"><b>Посмотреть</b></a>
+                </div>
+            </section>
+            <% }); %>
+        </div>
+    <%- include('partials/footer') %>
+</body>
+</html>
