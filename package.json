@@ -29,5 +29,8 @@
     "@types/mime-types": "^3.0.1",
     "@types/node": "^26.6.6",
     "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }
