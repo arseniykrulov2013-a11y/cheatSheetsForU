@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include('partials/head') %>
+</head>
+<body>
+    <%- include('partials/header') %>
+    <br>
+    <br>
+    <br>
+    <br>
+    <h1 class="text-center">Добавление шпаргалки</h1>
+    <br>
+    <div class="add-sheet-container mx-auto card">
+        <form class="card-body" name="sheetsForm" id="sheetsForm" method="post" action="/submitSheetAdding" enctype="multipart/form-data">
+            <h1 class="card-title">Добавить шпаргалку:</h1>
+            <br>
+            <h3 class="card-title">Название:</h3>
+            <input type="text" class="add-sheet-input add-sheet-input-width" required name='sheetName' id='sheetName'>
+            <h3 class="card-title">Предмет:</h3>
+            <input type="text" class="add-sheet-input add-sheet-input-width" required name='sheetObj' id='sheetObj'>
+            <h3 class="card-title">Описание:</h3>
+            <input type="text" class="add-sheet-input add-sheet-input-width" required name='sheetTxt' id='sheetTxt'>
+            <h3 class="card-title">Файл шпаргалки:</h3>
+            <label class="add-sheet-input add-sheet-input-width">
+                <input type="file" class="add-sheet-input add-sheet-input-width" required name='sheetFile' id='sheetFile' hidden>
+                    Добавить файл
+            </label>
+            <br>
+            <input type="submit" class="add-sheet-input add-sheet-button-width" name='sheetButton' id="sheetButton">
+        </form>
+    </div>
+    <br>
+    <%- include('partials/footer') %>
+</body>
+</html>
