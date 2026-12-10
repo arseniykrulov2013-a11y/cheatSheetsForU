@@ -102,6 +102,4 @@ app.post("/searchForSheet", async (req: Request, res: Response) => {
   res.render('sheets',  {"title":"Cheat sheets for you | Каталог шпаргалок", "sheets":searched});
 })
 
-app.listen(port, () => {
-  console.log(`Server running at http://localhost:${port}`);
-});
+module.exports = (req, res) => app(req, res);
